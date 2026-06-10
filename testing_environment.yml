@@ -17,4 +17,4 @@ dependencies:
   - tomopy
   - pip:
       - pyqtgraph
-      - NeuNorm
+      - NeuNorm<2
